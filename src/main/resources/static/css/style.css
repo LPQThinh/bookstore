@@ -1,0 +1,8 @@
+body { background: #f5f7fb; color: #212529; }
+.navbar-brand { letter-spacing: .2px; }
+.card { border-radius: 12px; overflow: hidden; }
+.table thead th { font-size: .88rem; color: #495057; white-space: nowrap; }
+.table td { padding-top: .9rem; padding-bottom: .9rem; }
+.form-card { max-width: 760px; background: #fff; padding: 32px; border-radius: 14px; box-shadow: 0 8px 28px rgba(20, 35, 60, .08); }
+.form-control, .form-select { min-height: 42px; }
+.btn { border-radius: 7px; }
